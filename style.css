@@ -376,32 +376,25 @@ h1 span {
   gap: 40px;
 }
 
-.bar {
-  margin-bottom: 18px;
+.langs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.bar > div:first-child {
+.langs li {
   display: flex;
+  align-items: baseline;
   justify-content: space-between;
-  margin-bottom: 6px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
   font-weight: 500;
 }
 
-.track {
-  height: 10px;
-  overflow: hidden;
-  background: var(--line);
-  border-radius: 99px;
-}
-
-/* Lebar diisi oleh script.js dari atribut data-level */
-.track i {
-  display: block;
-  width: 0;
-  height: 100%;
-  background: var(--accent);
-  border-radius: 99px;
-  transition: width 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+.langs small {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
 }
 
 .group + .group {
